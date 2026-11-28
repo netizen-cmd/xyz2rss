@@ -55,6 +55,14 @@
       "episodes": 176,
       "updated": "2026-11-27T09:24:15Z",
       "file": "650589de7ee20b8016e1fca3.xml"
+    },
+    "68b7caceac6b4dc5a679e413": {
+      "pid": "68b7caceac6b4dc5a679e413",
+      "title": "逆转推理",
+      "source": "web",
+      "episodes": 15,
+      "updated": "2026-11-28T03:08:24Z",
+      "file": "68b7caceac6b4dc5a679e413.xml"
     }
   }
 }
